@@ -177,6 +177,17 @@ Existing residential properties were used as a proxy for potential utility acces
 Excluded areas and locations with insufficient input data were represented as NoData.
 
 ---
+### 6.5 Three-Dimensional Suitability Visualisation
+
+A three-dimensional representation of the baseline residential
+suitability model was developed in ArcGIS Pro to visualise the
+spatial distribution of suitability classes across the Ashbourne
+study area.
+
+![3D Residential Suitability Visualisation](Ashbourne_Baseline_3D.png)
+
+*Three-dimensional visualisation of the baseline residential
+suitability model across Ashbourne, County Meath.*
 
 ## 7. ArcGIS ModelBuilder Automation
 
