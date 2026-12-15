@@ -9,6 +9,14 @@
 
 ---
 
+## Project Portfolio
+
+[![View Portfolio](https://img.shields.io/badge/View_Project_Portfolio-PDF-00796B?style=for-the-badge&logo=adobeacrobatreader)](Ashbourne-Portfolio.pdf)
+
+[Download PDF Portfolio](Ashbourne-Portfolio.pdf?raw=true)
+
+[Explore Python Scripts](scripts/) | [View GIS Maps](maps/) | [ModelBuilder Workflow](ashbourne-modelbuilder.svg)
+
 ## 1. Project Overview
 
 This project investigates the spatial suitability of land for potential residential development across a 100 km² study area in Ashbourne, County Meath, Ireland.
