@@ -223,6 +223,10 @@ proximity analysis, weighted scoring and final raster classification.
 *Automated residential site suitability modelling workflow developed
 using ArcGIS Pro ModelBuilder and Spatial Analyst.*
 
+## 8. Python and ArcPy Automation
+
+A single Python script was developed to automate the residential suitability workflow from source data preparation to the final classified suitability raster.
+
 ### Complete ArcPy Automation Workflow
 
 [View the complete Python and ArcPy script](scripts/ashbourne_suitability.py)
@@ -247,9 +251,7 @@ The published script is a portfolio adaptation of the original
 academic workflow. The adapted version has been syntax-checked
 but has not undergone a complete end-to-end rerun.
 
-## 8. Python and ArcPy Automation
 
-A single Python script was developed to automate the residential suitability workflow from source data preparation to the final classified suitability raster.
 ### Python Scripts and Implementation
 
 The following scripts demonstrate selected components of the
