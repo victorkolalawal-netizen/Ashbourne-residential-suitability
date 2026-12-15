@@ -438,6 +438,6 @@ Technological University Dublin, Ireland
 
 This project was undertaken as part of postgraduate coursework at Technological University Dublin.
 
-The original programming workflow incorporated adapted university laboratory materials. 
+The original programming workflow incorporated adapted university laboratory materials. AI-assisted development supported selected debugging, validation and structural organisation tasks. 
 
 The underlying geographical datasets remain subject to their respective ownership and licensing conditions. Original restricted datasets are not redistributed through this repository.
