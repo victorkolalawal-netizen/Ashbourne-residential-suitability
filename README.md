@@ -209,6 +209,20 @@ The automated workflow reduced estimated processing time from approximately six 
 
 ---
 
+### ModelBuilder Workflow Diagram
+
+The following diagram illustrates the automated geoprocessing
+workflow developed in ArcGIS Pro ModelBuilder, covering source
+data preparation, terrain modelling, constraint generation,
+proximity analysis, weighted scoring and final raster classification.
+
+![ArcGIS ModelBuilder Workflow](ashbourne-modelbuilder.svg)
+
+[View full-resolution ModelBuilder workflow](ashbourne-modelbuilder.svg)
+
+*Automated residential site suitability modelling workflow developed
+using ArcGIS Pro ModelBuilder and Spatial Analyst.*
+
 ## 8. Python and ArcPy Automation
 
 A single Python script was developed to automate the residential suitability workflow from source data preparation to the final classified suitability raster.
