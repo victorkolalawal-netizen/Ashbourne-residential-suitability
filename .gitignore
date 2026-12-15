@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ArcGIS Pro and geospatial temporary files
+*.gdb/
+*.lock
+*.sr.lock
+*.aprx~
+*.aux.xml
+*.ovr
+*.tif.xml
+*.tmp
+
+# Local GIS working directories
+scratch/
+scratch.gdb/
