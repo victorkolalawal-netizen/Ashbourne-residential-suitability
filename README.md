@@ -281,6 +281,12 @@ The road weighting increased from 15% to 20%, while the bus stop weighting incre
 
 The weights for commercial services and watercourses were reduced to compensate.
 
+### Alternative Weighting Scenario
+
+![Alternative Residential Suitability Map](maps/alternative.png)
+
+*Figure 2. Residential suitability under alternative factor weights, prioritising road and public transport accessibility.*
+
 | Suitability Category | Baseline (ha) | Alternative (ha) | Change (ha) |
 |---|---:|---:|---:|
 | Very Low to Moderate | 4,039.09 | 4,187.12 | +148.03 |
