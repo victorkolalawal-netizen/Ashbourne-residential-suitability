@@ -341,7 +341,11 @@ The ModelBuilder workflow incorporated an additional precautionary 2 km flood se
 
 Both workflows used a separate 2 km search buffer for proximity calculations.
 
-The implementations therefore produced different classified extents. Processing time comparisons are indicative rather than controlled benchmarks of identical workflows.
+The ModelBuilder and Python workflows produced different classified
+areas of 7,032.51 ha and 7,337.88 ha respectively. Differences in
+flood constraint implementation may have contributed to this
+variation. The individual effect of this methodological difference
+was not independently quantified. Processing time comparisons are indicative rather than controlled benchmarks of identical workflows.
 
 ---
 
@@ -434,6 +438,6 @@ Technological University Dublin, Ireland
 
 This project was undertaken as part of postgraduate coursework at Technological University Dublin.
 
-The original programming workflow incorporated adapted university laboratory materials. AI-assisted development supported selected debugging, validation and documentation tasks.
+The original programming workflow incorporated adapted university laboratory materials. 
 
 The underlying geographical datasets remain subject to their respective ownership and licensing conditions. Original restricted datasets are not redistributed through this repository.
