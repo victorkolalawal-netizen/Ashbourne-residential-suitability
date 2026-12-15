@@ -212,6 +212,27 @@ The automated workflow reduced estimated processing time from approximately six 
 ## 8. Python and ArcPy Automation
 
 A single Python script was developed to automate the residential suitability workflow from source data preparation to the final classified suitability raster.
+### Python Scripts and Implementation
+
+The following scripts demonstrate selected components of the
+residential suitability analysis, including weighted scoring,
+raster statistics extraction and automated validation.
+
+| Script | Functionality |
+|---|---|
+| [scoring.py](scripts/scoring.py) | Weighted multi-criteria scoring and suitability classification |
+| [areas.py](scripts/areas.py) | Calculation of suitability class areas in hectares |
+| [class_areas.py](scripts/class_areas.py) | ArcPy-based raster statistics extraction |
+| [counts.csv](scripts/counts.csv) | Classified raster cell counts |
+| [test_scoring.py](scripts/test_scoring.py) | Automated suitability scoring tests |
+| [test_areas.py](scripts/test_areas.py) | Automated area calculation tests |
+
+### Code Documentation
+
+[View Python scripts and execution instructions](scripts/README.md)
+
+The standalone Python examples can be executed without ArcGIS Pro.
+The ArcPy raster extraction script requires an ArcGIS Pro Python environment.
 
 ### Programming techniques
 
