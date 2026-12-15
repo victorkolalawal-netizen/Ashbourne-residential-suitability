@@ -23,6 +23,12 @@ The analysis was implemented through three approaches:
 
 The project demonstrates the application of geospatial technology to sustainable development, infrastructure planning and evidence-based decision-making.
 
+### Baseline Residential Suitability Map
+
+![Baseline Residential Suitability Map](maps/baseline.png)
+
+*Figure 1. Baseline residential suitability classification across the 100 km² Ashbourne study area, generated using ArcGIS Pro and Spatial Analyst.*
+
 ## 2. Key Project Results
 
 | Metric | Result |
@@ -293,6 +299,12 @@ The results demonstrate how changes in planning priorities can influence spatial
 Eight A2 New Residential polygons were extracted from GeoHive GZT Current Plan zoning data and compared with the baseline suitability model.
 
 The zoning dataset was independent of the suitability scoring process.
+
+### Residential Zoning Comparison Map
+
+![GeoHive Residential Zoning Comparison](maps/zoning.png)
+
+*Figure 3. Spatial comparison between modelled residential suitability and eight A2 New Residential zoning polygons extracted from GeoHive GZT Current Plan data.*
 
 | Classification within A2 zoning | Area (ha) |
 |---|---:|
